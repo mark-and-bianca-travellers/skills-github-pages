@@ -1,0 +1,11 @@
+---  
+title: "Sunday morning"  
+date:  2026-11-29 08:22:22 +0400  
+---
+It’s Sunday morning, we’re in Pointe D’Esny, just up the road from Bridget’s, where we’ll be returning to, tomorrow.  More on that in a moment (assuming I don’t get distracted).  
+  
+We have taken a little apartment on the coastal road, closer to Mahébourg, for a long weekend.  We’d walked past its beach frontage a week or so ago, so we knew it would have wonderful views, and so it does!  
+  
+![view from Summer Breeze]({{"/assets/images/view_from_breeze.png"|relative_url}})  
+  
+We do both enjoy this side of the island, with its quieter pace and fewer people, and Mahébourg, with a more ‘local’ feel - local people going about their day-to-day lives.  We’ve chosen to stay with Bridget again, next week.  We found her place to be more homely and less ‘hotel-like’, with the personal attention from both Bridget and Smita adding greatly to the experience of being here.  Plus, coming back to this side of the island makes us feel like locals (!), having (a little) knowledge of where to go and what to do, like arriving at a supermarket precisely as it closed last night!  But, but we did know where to go to buy croissant to have with our coffee this morning; we’d had a conversation with the lady in the ‘superette’ last week, who’d said that they had fresh pastries from 7:30am.  True to her word, they did.  After having already poured our coffees - Starbucks Nespresso capsules - we remembered our conversation, so jumped into the car, tootled down the road and filled up with croissants and pain au chocolates.  Back at the apartment, with coffee still hot, we’re around the table on the balcony watching the weather.  We’re looking into the bay where we had begun our catamaran trip, hoping to catch sight of our friends, Phil and Lynn, leaving the bay for their trip that they had organised for this morning.  However… this morning is the first morning we’ve had ‘real weather’.  The sky’s grey, the wind’s blowing and the rain is falling as a heavy drizzle.  Not the best day for a sailing trip.  Our friends have had just the same thought and decided to visit with us, instead.  Such a lovely morning of coffee, pastries, excellent conversation and too many peanuts.  Sadly we’re not well equipped to receive guests, but we’ve had a great time.  
