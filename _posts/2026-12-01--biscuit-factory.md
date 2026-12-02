@@ -33,4 +33,4 @@ After the short but interesting tour, we were given the chance to taste and buy 
 
 They really are good! There are several flavours, all with natural flavourings… we bought 4 packets (which are unlikely to last very long!)
 
-[biscuit factory website]({{“https://biscuitmanioc.com”}})
+[Biscuit factory website](https://biscuitmanioc.com)
