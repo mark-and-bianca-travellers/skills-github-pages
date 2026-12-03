@@ -1,4 +1,3 @@
-# 2026-12-03-speed-boat-trip  
 ---  
 title: "Speed-boat trip"  
 date:  2026-12-03 07:38:01 +0400  
